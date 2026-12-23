@@ -50,7 +50,7 @@
 
 # 👩💻 About Me
 
-I am **Mohit Sharma**, a Senior Azure DevOps Engineer and Azure Cloud Engineer with **10+ years of overall IT experience, including 5 years of DevOps experience**.
+I am **Mohit Sharma**, a Senior Azure DevOps Engineer and Azure Cloud Engineer with **10+ years of overall IT experience, including 5+ years of DevOps experience**.
 
 I specialize in designing, implementing, automating, securing, and optimizing enterprise Azure cloud infrastructure.
 
