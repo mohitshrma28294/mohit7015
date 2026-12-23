@@ -8,8 +8,8 @@
 </h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/9%2B%20Years-IT%20Experience-0078D4?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/7%2B%20Years-DevOps%20Experience-00BFA6?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/10%2B%20Years-IT%20Experience-0078D4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/5%2B%20Years-DevOps%20Experience-00BFA6?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Microsoft-Azure-512BD4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
 </p>
 
@@ -258,7 +258,7 @@ I focus on delivering secure, scalable, resilient, and cost-efficient cloud solu
 # 📈 Professional Experience
 
 <p align="center">
-  <img src="https://img.shields.io/badge/9%2B-Years%20IT%20Experience-0078D4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/10%2B-Years%20IT%20Experience-0078D4?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/5%2B-Years%20DevOps%20Experience-00A86B?style=for-the-badge"/>
 </p>
 
@@ -325,4 +325,3 @@ I focus on delivering secure, scalable, resilient, and cost-efficient cloud solu
 <h3 align="center">
   🚀 Automating | Optimizing | Engineering Excellence
 </h3>
-
